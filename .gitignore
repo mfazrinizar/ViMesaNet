@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Datasets, weights and outputs, downloaded or produced locally. Root folders only, so that the vimesanet.data
+# package is not ignored; the weights manifest is part of the repository.
+/data/
+/weights/*
+!/weights/MANIFEST.json
+/runs/
+/results/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.safetensors
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store

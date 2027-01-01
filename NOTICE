@@ -1,0 +1,193 @@
+ViMesaNet
+Copyright 2027 M. Fazri Nizar
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains code adapted from the works listed in section 2. Each adapted file starts with the
+ViMesaNet notice and lines naming the works it is modified from, what it takes from them and their licenses. Section 3
+credits the works whose methods or protocols are restated without any of their code.
+
+
+1. Code written for ViMesaNet
+-----------------------------
+
+These files contain no third-party code. They use PyTorch, NumPy, SciPy, safetensors and PyYAML (and, when
+installed, SimpleITK, nibabel, pydicom, Pillow, huggingface_hub and torch_xla) only as dependencies.
+
+  src/vimesanet/__init__.py, hub.py, weights.py   package interface, released weights, downloads
+  src/vimesanet/ops/                    the Mesa recurrence, conjugate gradient, scans and the ridge solve (except
+                                        chunked.py, see section 2); the Mesa layer follows the MesaNet paper
+                                        (section 3)
+  src/vimesanet/layers/                 normalisations, feed-forward networks, stochastic depth, convolutional blocks
+  src/vimesanet/models/                 ViMesa, ViMesaBlock, the ViMesaNet backbones, ViMesaNet-IC
+  src/vimesanet/backends/               Cloud TPU execution
+  src/vimesanet/data/__init__.py, normalize.py, volumes.py, cross_scan.py, episodes.py, gin_ipa.py
+                                        loading and normalisation, cross-scan pairs, the training episodes and the
+                                        appearance randomisation (episodes.py and gin_ipa.py restate CoW's sampler
+                                        and GIN-IPA, section 3). normalize.py reproduces the order of NumPy's
+                                        pairwise summation so that results are bit-identical across NumPy versions;
+                                        no NumPy code is included
+  src/vimesanet/adaptation/             test-time support adaptation
+  src/vimesanet/evaluation/__init__.py, decoding.py, scoring.py, metrics.py
+                                        decision rules, scoring and Dice aggregation
+  src/vimesanet/training/               training: configuration, loop, optimiser, moving average, checkpoints, loss
+  src/vimesanet/cli/                    command-line tools
+  configs/, docs/, tools/, tests/, weights/MANIFEST.json
+
+
+2. Code adapted from other works
+--------------------------------
+
+Under each work are the files that contain code or definitions taken from it.
+
+SSL-ALPNet
+  Copyright (c) 2020 Cheng
+  MIT License (text in section 5), https://github.com/cheng-01037/Self-supervised-Fewshot-Medical-Image-Segmentation
+  src/vimesanet/data/prepare.py: the preparation of the CHAOS and BTCV volumes (the preprocessing notebooks).
+  src/vimesanet/data/augment.py: the slice augmentation (sabs_aug). SSL-ALPNet credits parts of its augmentation
+    utilities to Dr. Jo Schlemper. The affine warp and the Gaussian kernel reproduce the arithmetic of OpenCV's
+    warpAffine and getGaussianKernel, which the original calls; no OpenCV code is included.
+  src/vimesanet/data/datasets.py: the label names and the fold blocks.
+  src/vimesanet/data/folds.py: the SSL-ALPNet folds.
+  src/vimesanet/data/settings.py: the strict exclusion of training slices.
+  src/vimesanet/evaluation/protocols.py: the EP1 protocol.
+
+ADNet
+  Copyright (c) 2022 Stine Hansen
+  MIT License (text in section 5), https://github.com/sha168/ADNet
+  src/vimesanet/data/supervoxels.py: the 3-D supervoxel pseudo-labels, re-implemented in NumPy.
+  src/vimesanet/data/datasets.py, src/vimesanet/data/folds.py: the CHAOST2 and CMR fold sets of the ADNet line.
+  src/vimesanet/evaluation/protocols.py: the EP1-ADNet and EP2 protocols.
+
+CAT-Net
+  Copyright (c) 2023 the CAT-Net authors (Yi Lin, Yufan Chen, Kwang-Ting Cheng, Hao Chen)
+  Apache License 2.0, https://github.com/hust-linyi/CAT-Net
+  src/vimesanet/data/datasets.py: the SABS fold sets.
+  src/vimesanet/data/folds.py: the support index of the ADNet-line folds.
+  src/vimesanet/data/settings.py: the lenient exclusion of training slices.
+
+Mamba
+  Copyright (c) 2024, Albert Gu and Tri Dao
+  Apache License 2.0, https://github.com/state-spaces/mamba
+  src/vimesanet/ops/chunked.py: the stable segment sum and the chunked decomposition of
+    mamba_ssm/modules/ssd_minimal.py, applied to the Mesa layer's states and conjugate-gradient products.
+
+scikit-image
+  Copyright (c) 2009-2022 the scikit-image team
+  BSD 3-Clause License (text in section 5), https://github.com/scikit-image/scikit-image
+  src/vimesanet/data/supervoxels.py: the Felzenszwalb graph segmentation, through ADNet's 3-D extension of it.
+
+
+3. Methods and protocols restated without their code
+----------------------------------------------------
+
+MesaNet (von Oswald et al., "MesaNet: Sequence Modeling by Locally Optimal Test-Time Training")
+  The Mesa layer, implemented from the paper in src/vimesanet/ops/mesa.py, src/vimesanet/ops/solvers.py and
+  src/vimesanet/models/vimesa.py.
+
+CoW (Concentrate on Weakness), https://github.com/jcjiang99/CoW
+  The supervoxel episode sampler, restated in src/vimesanet/data/episodes.py.
+
+Q-Net, https://github.com/ZJLAB-AMMI/Q-Net
+  The layout of the preprocessed Card-MRI volumes (CMR/cmr_MR_normalized) that src/vimesanet/data/datasets.py and
+  src/vimesanet/data/prepare.py follow.
+
+RPT, https://github.com/YazhouZhu19/RPT
+  The preprocessed Card-MRI volumes and supervoxels of the ADNet line, in the form src/vimesanet/data/prepare.py and
+  vimesanet-supervoxels --from-folder read.
+
+GIN-IPA (Ouyang et al., "Causality-inspired single-source domain generalization for medical image segmentation"),
+https://github.com/cheng-01037/Causality-Medical-Image-Domain-Generalization
+  The appearance randomisation, restated in src/vimesanet/data/gin_ipa.py.
+
+
+4. Pretrained weights and data (not part of this repository)
+------------------------------------------------------------
+
+The released weights (see README) are downloaded from the Hugging Face Hub. ViMesaNet-T, -S and -B were trained on
+ImageNet-1k. The few-shot models were trained from ViMesaNet-S on the training scans of CHAOS (T2-SPIR) and of the
+Synapse multi-organ CT (BTCV) dataset. No dataset is included. CHAOS, BTCV, MS-CMRSeg 2019 and ImageNet-1k remain
+under their providers' terms.
+
+
+5. License texts of the works not under the Apache License
+----------------------------------------------------------
+
+SSL-ALPNet (https://github.com/cheng-01037/Self-supervised-Fewshot-Medical-Image-Segmentation):
+
+MIT License
+
+Copyright (c) 2020 Cheng
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+ADNet (https://github.com/sha168/ADNet):
+
+MIT License
+
+Copyright (c) 2022 Stine Hansen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+scikit-image (https://github.com/scikit-image/scikit-image):
+
+Copyright (C) 2009-2022 the scikit-image team
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+3. Neither the name of the University nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE HOLDERS OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

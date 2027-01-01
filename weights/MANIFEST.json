@@ -1,0 +1,9047 @@
+[
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "483705ce7ee92cac9b1ac8e5f3895a90712170ea00374c3e31c0db019208d5a7",
+  "state_sha256": "4f4cef4011ceceb404fa3986219a13906f97b42a36026b650d727de027b4c4c3",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "9da519af95558199ba951f8db95ff37c9f64adc5ed7037d8b9d2486d07656a26",
+  "state_sha256": "fabdd1c7f52086cf9b58843db6961e4f21af4838aa4d051ba0a754e5faacc1bb",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "81620db41d352dbeedd5dcc9e2af6d732ff3f758ad9fc470f0d08f8815a3c494",
+  "state_sha256": "4e9abce6a3cc66b724e7af417275fc01566c21844ebfe8d2467b4c02c07dd23a",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "5b773e7336df91eeaa8c6b65cdca65e0de6bc3ae082541c32729b9caf3f690ce",
+  "state_sha256": "84e4abf96f9f7536e3a3fd3a4b2ca2879206bcf3b4f76142d240022b2d2ce067",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "8d394479e06e93d92e65e9b1351c97c7400a9a3dad92abaf8399a781c10a36f7",
+  "state_sha256": "66bb4ea8182b82c396e7e75d1859699ed47393e3617d783575193ab827a305f1",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "62d7eb2bfe8d753fa105c19b13767395c98060cf336da44fd5d8c78d7ec3c9c0",
+  "state_sha256": "b10d1606998a19cb9b69968acc15dc08aaaea3a4ffa4184c489d5ebf76ea1951",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "bd73eef81f26fd80a2f405be75e1f44b09f83ff22a0e0388d269bb705d3204b0",
+  "state_sha256": "0858e996f32e240e73b3253b3466a07b780a70ffccc7f2b0ec3b246a1e054474",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "c31ffe389a923d069e85ce478603169e37c10285b6a91d31a1d9777bc09981fe",
+  "state_sha256": "c3b6d6976416b2d3e0caadedc9fc71a8274bab31e3781285b9230ee7c0fd3d52",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "5c53a5640996db5e048542e76b266fb3d1c3609bfc91e24a0be66a5c1b2de386",
+  "state_sha256": "bc3e02a75ad5ab8a1a73cff75aa3cab28582aa2719ea6874c632089dadb03d6e",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "f7cb96292d6323e9cdefd47eab6323e77f1888a27879614790ed65f24f13af28",
+  "state_sha256": "cc71f426c300270936ecb4bec3c40a1fdb28bbebc283d4fdca27379b28fc1619",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "31d1c1486ee8c8237a478b5502fbf5042925b0fcdea1f1a358471ea954b8823b",
+  "state_sha256": "5664fec86697fd4a3b4b85cfd0b1766ac55be38c0012aeeb1210f15d321c9fbe",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "b238e140321b8212738bb88e71aef592190125030c63e71ea0b15024f37aaa75",
+  "state_sha256": "61159fd8e6db2a31fc1c13d590052c5e1f7991c407292dd4e77b66765688e380",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "46ba3e13cb51cdd033cbc2ead1411a9c3ba9b298046fd8134e433013fd90805c",
+  "state_sha256": "55162a41b04a7e8c19850b0d583d80436243fa0914772237842a7607e27847a3",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "56e246bc269eec35d65c46495f25fe71effd0ecc82a07c614c0b6f9481ed70f2",
+  "state_sha256": "3fcb10b600c4ef02f9714818a7aaf4afc911df11c518c53fe0f0230bad3bfa21",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_lenient/vimesanet_s_ic_chaost2_lenient_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "d11bde6d5c3856bafd89cf2713fc00feb16f3ab2028fb72b60efd85c0a6a2008",
+  "state_sha256": "3eac073290812b6958d6c93db17c1785aaeab2aefbe0133608ba5fe060baa8b5",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "410a07cb2c898bc0539f2dc512f48400664dc7acf44b78978da53d0e94320d62",
+  "state_sha256": "52fdc8b5a5f24897c0e3a3fe425956ea903c8cb6f21871449b224a666b213c9a",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "f6b1f6ad00cb72162d5c515d448adf42ffd1dcbbb93116b0319064a268abcded",
+  "state_sha256": "34a4f2c9acab80ffc6e516073aa15560ffda6e8a5a643bed0f948a72955e66b1",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "b3ea8822b5130ac9bc5e49589f537b0874266a4330a8678a62bbfe3cd9e97f2e",
+  "state_sha256": "8eeddb4ebfe23ed35ea39cc78c6ce65fd069946993831fcd89d1d164e38bbfb7",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "3b960336428437641d30b6fb87489ffb6a8b8817d7c38dfb76348e9fa8aa55f7",
+  "state_sha256": "9e0bdde34d1a37afd4607d418316848b572c9a8090af48f4524b57220ad32715",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "fa08fe1ac6a7abb57abf49ab8e351d659f878130f62d5eea799baa9b733e152f",
+  "state_sha256": "e4193d8958304fc76b6b2c8549195164729dc77342ffbddd4b8f24648c6f1e7b",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "2e14498ad33ac2058685116f147feedb9aa1875d579e64b3a99c96e058e7a4f2",
+  "state_sha256": "4bf825b3dead3ab76bc6e480fcc6eb63566740bab02d5fda4cc2629627dde2f6",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "5c55b9594d2bc04cec23e4d932b7e242f223f413abfc1b505012e0b773aeeeb4",
+  "state_sha256": "85c8aea0b205fc6b4578505312b187549a57f0000632151a2b9e274d0e547d6f",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "15b6e27c1a29fe2ff84bbb32a3d7d5a2067a8624c8cba305fe7681fa7026fb7f",
+  "state_sha256": "ce92f9aad69abed548568f48b2e649950921ec1b4aa3d83a8e91ea1870dde49a",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "07d668b0901310bb969c35986497cbf5f3d93326c82855c25e34a6c839fa557a",
+  "state_sha256": "fe2811939b81a9a5609a2635fc61e1c848323a215882fc53fecb103acd02e503",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "912b701553e6f13456e55879ebec73c97000dfa6ae5474a22876dabbe8234439",
+  "state_sha256": "0c79dc487498477270bb7f6639c36333d2c3109ab92fdff8cb8dffee5b29cba9",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "ce12d7d13272e5d3b856a445a0a12466f7556861150bc2c902eacd51e7ae63dc",
+  "state_sha256": "5b2784ce7f2d365fc98a49817afc9cf13a59644e3a56ebff367e63a3c0ebf5ca",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "b86021a445f5910630fbb2cbcaa96dff95ac7f2c23330547b464272580ce6d88",
+  "state_sha256": "4a294c085b274c351b138e32d793628c876932e589aadff8d711b88a7acbc681",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "5e9f74b639e668573b13ca44807b01ac2b6d591494d536dd6a9b1d18d4fb1b20",
+  "state_sha256": "314f3a4cb5ba64fd1f96042f2df47a4b4d2e10c2e87f8fdd5fb0a13e140b8b42",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "6964b3bf2d07e5914c7dbe69dc644dda348789389646d605ecaee31b9e888118",
+  "state_sha256": "93ef70ef403fc26b7c972aa164577ad753817c7e35a8eac5c32f589726fb3585",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_s1/vimesanet_s_ic_chaost2_s1_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "c4c0dbc5748a0ae2d48671397a33517062e0acb18525876fa8af78da5aea8b7c",
+  "state_sha256": "f899bdc011647557fc8b39ba0175a2cd9b829ba0088e4536393a28e523970402",
+  "steps": 12500,
+  "trained_on": "NVIDIA T4",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "3152c0d71963c23959a3e1ff26b880250ac87a4b1729f61c9112a3904c0c366c",
+  "state_sha256": "44884e8951d4cd99bb93e6aaae69068e5e590ac92627a4ef4c0d7a92972d104b",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "fb9bd4969b99e2c1cdb27346c20dcaaa855c49ea39d52e841f61c77067263963",
+  "state_sha256": "0134be4df3a1101be2a81d18db64f40cdeb7a1125a1d098bd6039c774fadc5cf",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "9545e6fefdb4be045430091bcfe9645377edea4f8fbb726f57e96a9f9ed87909",
+  "state_sha256": "670829adbf9ba20a19bf385db9cad3fd151c4cc8c28e18432ab98bea6e66d454",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "8dd9809acf6642b8577749a9d80f67a97e6242112e81c5e606fc92251797e8ec",
+  "state_sha256": "97e9067f0c60cc9e578fb92d841df09cd33f9872b7d1cb5963e58505f04b04e5",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "cf481c0977721344cd987e6ff816dcec18753f49698789e2cf5b60fba5a0df0a",
+  "state_sha256": "38bab7fa5d27a022a8d3345a6e7d56c264e59c6637fe56a1ba45089ecb8b1c9b",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "5cff482641b982836ddd674578d5f4dc1f398806c0e5af557ec16d51d7ecb7ac",
+  "state_sha256": "02160abc202557a291a4859a3cd6901d043df7854347fd7bc6a6c6a9f0cb47e0",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "885d8a3c9c64f23d1da56a589e82b6d72d29df6081b7dda17cfc4885d45cfd10",
+  "state_sha256": "3159ef4c4783c5ae5a739c520cb78e2a8594eee70fb767168da2dd8a825ada2d",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "ae236b96928e3de4f0855f965f496ee2c20c3c217e316f9cfa555e6a90e3e4dd",
+  "state_sha256": "b087cdb756fe9f8f7a8d7db23c043b914c71f2b46f6cc41220b2a7a0f879b820",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "42bb85e6ab77d4a3dea360c19c86500d9cc7ebb959fa22d25274440d003d5433",
+  "state_sha256": "57e67c66910976c56050f916ea063fe96e12ceaae5f078a8de5f191857c33935",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "fb654e8677fcaa45227e4b087c0b124f887052ebd0c360915ddec8442ae2920b",
+  "state_sha256": "75bea206b5f746df38134fa9840b4b08848a34f80a0ccc86237b611d1482d2bd",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "de8d2ad60f746b5ccda5511f04a01b565681ed1a5a84d96eb78a9b3397e079a7",
+  "state_sha256": "5728eb44f8fbf758bd25b0cd7a9ab9a53d45fec374173c527fb4da0f3ccfc969",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "440be23dd1b03c4a1b647943fc5f7ffc22ffade4741dab786dbd2aafad8e127e",
+  "state_sha256": "b170c505c72fb786d062545af5e4ea817047b80bd59606e13259e650086e7c0a",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "d178ec13e3de08fc8d56bba2bc0f70fd5b88589c83517d0730006bc0760278b1",
+  "state_sha256": "c3745b0116ca4fcb08a8d2ccea1fa28d0e944e9415569c8b9f83eaa7ef1e0d7f",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "8d6209bdbae65b478d1f1599534ac56cd5bfd81a937c3e8a68d7ad6000da4ffe",
+  "state_sha256": "22fe00b8d618bd99b54df1df88e3fefccd600352ce90a5b62ad83f9e714365c2",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_lower/vimesanet_s_ic_chaost2_strict_lower_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "2f56595f24370d7dfd708e52ce1b9057e91f85ab04a7f50927206a0ee80fe70e",
+  "state_sha256": "7860b0f27063a5226c6f7bfef348ff60b1e05943c3e982de894aa74c864a75e3",
+  "steps": 4500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "d76d9b9bef8ea0261e65dfaccad574c40c4c8d11ab1fb5abf9b851d2cfbd28a2",
+  "state_sha256": "4f085ad3ae2510e3ea6c5eff64b47885b1f6079fab20de156f4bb2cfbf18c49f",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "268e9c7d8f861971e2c88ad9af88bde5dac200624379b0c66396fed4f5d803a2",
+  "state_sha256": "8b67215b8819514ca9f4a4452de13f1898288751c3eff7d5b349815d172a8fcc",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "322424e8fbbf7ec1869cb6e40fd436cd480c6486e83a2453e90420e8ecb4fe40",
+  "state_sha256": "948c02c6fb6b0fab55a7981ec600bae0550352ed69817b056fef0e9562eca2d7",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "31873e2558c87fd6ef7f84ff7526e74a2f25496af4c2176e2997e0b9f9e8ddfb",
+  "state_sha256": "d8f92762e581d5db9e9a49273414bac8127a129defecd5ecf5cb5e37e4a1a58b",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "2aa1907abe8492264a8595c0a9964b95ba08377ee01e8b4508385a26045a5da7",
+  "state_sha256": "5d4f4848ab04042b152d912a05833f15ffbd31e1f7d006daca679b0d4d5af8dc",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "41a673435c77b875d6717ac8b9ff7be0bf38d23f39fa1107b8833ba18d4b0ffa",
+  "state_sha256": "ff5134828c652e3e0a39d3c8d33eef00de7d6d7ba32273f5c0349e739b90c529",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "95464bb90c115306870666b89af62e3f5f712a1a1bec136a2ae11284b543ca1c",
+  "state_sha256": "d17c06bfb9d67ce4d0c42f9103324db17d8809164da1fb858261eef18cc0f6af",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "76b05260ba7067323d6f86cff22d9f39bdf876e78980dcb951b2617d840c1900",
+  "state_sha256": "02a07923ceea536abe0d66e73772725446763d0217b33dc5bcffb2b8a3bea14b",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "e7763be2aeeae31c82240ed629c97262196304d0ebf932a6f9ff882c19a7cbec",
+  "state_sha256": "dd35d45353d4635de96aadf7c2767fb51c2c5715402e260f5c16ae8972b3fae1",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "e4be8c36f19e4713f5c80f525518c4d5232ff94ea72d60c9a8819c1593c9f0aa",
+  "state_sha256": "e35616f7b0b6d9b279b69ff4a43c029adea751767044b478471a3357afa362d0",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "1a6e17d76b27f343084d7f46ec1b2113a17afc4d69f45c1c2868dd1f9df272ae",
+  "state_sha256": "4947e8a66e1fe1d11eee671f1a2b4aa38c742ee549161ba59e1b804db70d01f3",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "d0b9275b8685c68036b59f1465c08cdc79aacfc96249448d6aa6f2d6dbd4e9e1",
+  "state_sha256": "33ae18935634256907798ac3265f2f5b1424860d40f1654a3422d30560325a2b",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "a053b58d2634823b53c9475cab9f9b03088bf5fa4ca1b2c9b28f0e39d1e81084",
+  "state_sha256": "bb68bf7ae73a4166e47a1388fee82ae48b1e5d4bb33ca0a347b66691ff8c154d",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "bc59d5c159be99ffa7d8185ed4424a861ae226b1efe970cdfb6db4f4ccc05dc4",
+  "state_sha256": "fa778ae063f3374d9922cf3da28490b3fb977503367b3047c111eb6ac9eb3b30",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "chaost2_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/chaost2_strict_upper/vimesanet_s_ic_chaost2_strict_upper_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "22d9cc1f107c1a756c49748079bdcedd2c22a728df412cac10e3c38d4b4ba78a",
+  "state_sha256": "4074cf90afe7713be6f16c36324d94c35b7b05d9d330fb9a7da879b88ed77ef6",
+  "steps": 3000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "b635496ca39b7157b1203364a5003d6cbffa3a6d3536723257b35d879f46bf9e",
+  "state_sha256": "1d1ab2d82235ed02267a47c51ec9f984e08c9eb578ba24b821d3568f6dad176d",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "56b1865a040877c8d77eb99ca726cfee03a54f8cad643c99b311c8f401dec41b",
+  "state_sha256": "0fe4fac5799d66968060ab98279321012787cd08b68ad7c4ede7bf3a7aa11818",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "15ea8b611ee9dabd7dde9ac5ac7f1ce9ac8f47c5972bc3d2659b22053038909d",
+  "state_sha256": "5acc6245dfbcae7464a6e930a1cb2ad464e9c9b60ca32781d2a30b581b823528",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "2df962fe54ba01ec5cfe9c04651bdf6b4b58ff1b84ab060da838fe899f8e60c8",
+  "state_sha256": "ef758a99137d2ffc97d249b37cab0fd6d8c6f3d36f49b36ee77a5094c4d624a5",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "398f5a3c1118e0b933c5f24eae2abf3bbb2aa5aa798b0fd52e3185922eb3018c",
+  "state_sha256": "a5ece357654e1b8a193ecf6fc6a8b744142fb15a1f33a02b35945d42909b9c74",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "b0eb042308e95979778c273aece4d26aec1d42c71c33585ee69e9e31e75cbbd2",
+  "state_sha256": "dd53e4e9472d8678968a7badd45af3d1140c82ed09505ba1966a714f6622d82b",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "f81ce3328f8e7c8fecc3f46687bc887489fe0ebfd4f220ee031c50eb2b0c3454",
+  "state_sha256": "3a28e516903be4ab818c3f69671b02581b2f52ef10b82e2320225a298f6d7b50",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "a195d667f413487c89e519344365fb1bd4113b18146cadafeb6b97ed4c552c39",
+  "state_sha256": "12fbe37960f290b35228f50aa6ec68e393fd6e06f9b762d7125250102af18057",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "85f30615e79888ffa23d9d08f4851d9bc4cc23721cdb9b0d7d27054885db0a45",
+  "state_sha256": "08e51702b0320f3020cd3d54252c63464b683fc7a093100995108aa58cdbd25f",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "314bbe719590ca96f38e963e94ae5310366eb3082b7e057a9045fbebc303f8dd",
+  "state_sha256": "9f9b5a390ea7028e05f15b590ae905184f2d180ef04de9e01f2d6d5e3bc55c33",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "7f73a83db9b830a6a8e6199977a9122848fbe7180acec1e0c9ae09c7d880744c",
+  "state_sha256": "76e88b320ed5a7988c15aa9c3c9407b3a46cebf38753e5bc7b19809699435c8e",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "701ac01c1136f029ae0ed74a3b383f7a8f51603b7aa844f838d57c847945f068",
+  "state_sha256": "986819cc9329ccd7b02ecdf109f84b35a9976e00a705db519d1d0f7ed1177927",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "2040e07c3b1d77055ab04e23a67dd364588bac454bb0b40cf963781e6a7e1ea2",
+  "state_sha256": "d9ef494cfaf69c59629dd227c0d818a129b3bcbfa0c86d2a088503c0f9491f67",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "09cc0474ade53a7de93f1e6b07b019e4e7886a9bd3fb54c32fb07ef5fd1eb683",
+  "state_sha256": "386727db878dcc8f042d7095f53011dee5cf220836d78ec55ded4d73dd3eb75c",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "cmr",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/cmr/vimesanet_s_ic_cmr_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "bb5bec080592d37acd89fe25ab46a337b76808b28231f636c591cbf4ecebb1ba",
+  "state_sha256": "725ed3211dbf4e63c1f184d7854dc9d403428ae7d9cf609698d9da88870fab85",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "5a4f3783467d0922b5a690500c68fb638215f217ec184b8d951aa055ba7d775f",
+  "state_sha256": "ec1d49177f5d67e22637d73f287079c8740bd0efe69aba51568b29197a504f03",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "f7c43c856df10292a47fa56febe0238020171aaf715fca9e9c12f7e12f4591de",
+  "state_sha256": "91f129cbe4d54881e23bd87e2aa220bb05761ecef4a1ba4ba4ee44dfe18eb55a",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "d538710e5301900ae622251158ce90c23c27826604a2b47bc0e6ac6b1ae505ad",
+  "state_sha256": "cde761bf28244a85d6a8ee09a861d4058db76fc272c6e1b2d2122a8a6a39cab5",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "3644892f24aa70f6a2c355701bfdf3e7517386a25fb6dd9e62162fbbb8426624",
+  "state_sha256": "7d2b0d352a25e84afa1f63c7547783a83f98672a577ae54075521c7656954be6",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "ce6c6e77555c79e86803f93affab364773c58d280230417e70f44f0294021b72",
+  "state_sha256": "7594e5b8db655c78141d6b06a4efef58424028bbd1dedef74f370e79f2137080",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "b2f9a585544becbcb8fe4f1aed25b53d504e7a20c48c09a06f9373ffdba1cffb",
+  "state_sha256": "be3a14558a1930c27f3d8be656b2a7de713253874203f69f18745497a84b1e7a",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "14f51407074b3628820f82d8210a65efeae73358695834ccb9ff223bdb356efd",
+  "state_sha256": "d16a2429bbb669e1807aa5dad6d105a8dd086a786d1e559c49357e24c996fb35",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "878ff929feb0e80816c6aa782a13b0b324d362ae578e643f76fbab5ae5c55f7b",
+  "state_sha256": "9762a68fbef919444bf485ecfd0ca2771d671a4f85ea37f012cc59b931eb9eec",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "f2b4984f168b7a05d1be0ef3de7178f2a7846a577912355c39dd4278af321037",
+  "state_sha256": "325c8851bb3522b0299b6bac4bde5ea29eb7f7b168d774a8e0d59c82822cce8b",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "d58a941b7f134e4be79049f58f86f1b091a5accdb223fba87b964d08f3d6d45c",
+  "state_sha256": "3decbd99bf1a9a648dc9ca38ca2c966180d07a6368b5e64ce8ea58c4e9d3c3dd",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "f0c87aed1eb26ef23008036ab7f97f5f8e4d4fa71d03f0174cd8ddd929f7fbdf",
+  "state_sha256": "52da66046551d7ecd3c5ebfc1ef7bb3e7272b96e8a8a139fcad412ab31bdeb38",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "3f7a17325e451550378abbc26aa400477828b8922a19077fc34f88f62f5172e7",
+  "state_sha256": "cfc3600e345db09e379e1544dfd34ddc92a90277297395be0e6bf157ce120216",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "c7567fa4bba1a72b3b41480272cd88ea3c0daaddf96395cd99c308d85d5eecb7",
+  "state_sha256": "3d3d9f29f9e6f470fe6a5759d4505f0c28df8a5431b4b9f794a2a29b24878223",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "bb9534bf68404f44e7e956d02e6f592ecddaac8dfa6183e27d1dae9ce48bbbf1",
+  "state_sha256": "8749cd1be5bdd8a8412e5bf1126ef99d8a257e39c86065628251fbcf1458daf5",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_lenient",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_lenient/vimesanet_s_ic_sabs_lenient_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "d26bb0a80d628ec278a4f097ad298a936c9426d9f06429dcc31f1d49eb522da3",
+  "state_sha256": "4745cc000b9fd2d90397fb61e8680e60c48672021728292c8daf78783d1784d5",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "922905d7c91542e3a4c792b79a85204146713b97d6666c8769563fbebba11555",
+  "state_sha256": "b5133221e5e55bc680073b7557921638597e97d54800361d6cb8221f2e5fefb6",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "823632d02cb93c6a014c760ba0fe842aee9476e8bd27a326b986d13df11f3abe",
+  "state_sha256": "839dab3a419bba337a6d9bee4a8471bc6908ad6db8e909d4463c96a8c543cc58",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "c66e3c81b5441f74d5764a3aed8e9c5c0c588372ca29422043de7fdcad7afcde",
+  "state_sha256": "062f29f5bdd2845d173a2aa3d5b1749dca8d957df2182e5861ee34f831a92d9d",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "617c559a9c0e0968a6fb6d6905ca32a675c80516b54144e903c6beb5f64b9b41",
+  "state_sha256": "9aa52cd560954df92f4d14e7860814eabe96a26cd679d3076f0ac80e74e71628",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "bfc4e2a2a1934a7bd8f7869efaffb49d3f8a082743f303fbd731b78569db1622",
+  "state_sha256": "9840d3735a8725c7fe70ffe4ff029f4c389d457fce26e77431dbf8e8147397f7",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "613c0302f1796b8e5c36342d32a353fe7cbff75b010f87e136a2e9e092896847",
+  "state_sha256": "50a43fe50c5b2c805273b9a922fa2ab615b724cba6e349872d0709ca9faa0561",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "8ea01a0c06e12a4282d4c98e5fcb4291437406644286d9ad470a92b9638c9eb4",
+  "state_sha256": "e54cae935e075db5f2d594fc490869f499f5705a5c337872758529bde97319fe",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "2ee3589e7bdd9942bc5512ee5134ba48c0405f25f9b062b435fd531f90278b20",
+  "state_sha256": "3286538664561e1da4c5f85f63e89dbc65c9fb2cf29a7a1d76fda989ab6e194d",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "b23384cd93dd6282791a9dfbee49e8f29e5bb86cbfe4e81c513ad06656c1ce48",
+  "state_sha256": "206193ea09dcba58f707c3ee7881b29d5f80a7394c0383936edb56311aa989c1",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "ca293aeaaa23ae26a62fb4edc26bde943f5b0cef4d3475546747fad8f451785b",
+  "state_sha256": "c16506794f95bdd196866a550860ab63420b571b57222f04626d90fdda8e3e12",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "f2688a474794170f32ea9fc0c96c7a365bc505e2cdb9b8fc5d7bc19f55d5a279",
+  "state_sha256": "34e31c1bb4eaa3464449900bdd37fd3d812fc87a7d4785a997a5d30ee5e2daf8",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "9fd9307a08806f866f397b9d105ccd972f09211f2cbfc117dbe6baca882d82ee",
+  "state_sha256": "6949158948e5a7539fccd342a865c8b16c5bba2b186f45c04cf935f4c75d07be",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "26418148250c101bb07475c72f042395ffb4a63d2ab55ad8ec0f73d29bfb42ae",
+  "state_sha256": "10e9f888880bcf47262ef725cc7e502ed65b6994a2bf6074d7ce2512e7dc16e2",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "0c05e093fd77ba2a2c42954f776c8dfa34f038627678993ab5f8a082715cdd9d",
+  "state_sha256": "9c722a6641e4f1b820ad0395664e40561b4e3066022ea41c64294cb9ce535c1f",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_s1",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_s1/vimesanet_s_ic_sabs_s1_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": null,
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "8136f86cd9f241a05e081bfb0d83f434479121ad28ed75f3966674519d935b85",
+  "state_sha256": "50d0c0c01d5cdf72670be55983363b6a518f968f2182fc2a23ad91c459b1afda",
+  "steps": 12500,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "6c473b65810778d17354c1aaeaefcae53be29790820dc8dc90154e0a19d4b3c3",
+  "state_sha256": "7c736b5f3f86a88ba7f41bcb131baa2fb38372f4a56ecd9e3f3b8c42f647a413",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "5880594507bb10ea9d6dc4a6c755593929a9de60b60e732889fd9e8f9b8abb6b",
+  "state_sha256": "06a5045acdececdce2c938373abf0ac93d0474c5fc5213b282d053d4d6a290f8",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "369fc3a924713cef80593a32aefa6260f454cea5a56332d8f236fed316b3c281",
+  "state_sha256": "d6df4b0ffd26632f2317d94597b6380779a1ce9a170f24db60ab62d75f870638",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "1edc77913b730c32f52b893efb58b8be55f4c9941b87291b54f4324b631efc7b",
+  "state_sha256": "c5ee8c9f21b6ba981bf64ba6ef7b2e48df4d7cd636c6692fc4ff899ad9217065",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "b609a6335df2d1c8d76a86edda9ff5a7e8814b5289bd27229cf1bfdefb233359",
+  "state_sha256": "2df82297d0aa3b44db21b5f54a63fb1cc28acad7600cc07ed0719022c6e306ab",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "21f991dd40c2f7f4c172f15a7e7e3f9b13597aa6d1110cbf8292204668b2c05b",
+  "state_sha256": "8d10f6884d4fe7077116b5e883eb05d73ed5b81cf83f66d3d4daefc23a4b3a98",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "67b1529d3b7a33abb65e4c75956ec268dbc1f5fc1fdea362790a93dc1b5307be",
+  "state_sha256": "7eda850fd8b79c307819560943a5c8c18c838f0635420cf0fa796a28b4544d93",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "53b4f743997af2148331e20ea430a6200bf4ffc255f8fad1b307ebf97ec5f2c9",
+  "state_sha256": "4a98578fcb652616fb490f747c73f4b2216067449edcf3183a325313d4e47ec5",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "89cd460a59b8a93021ea11ae18957e4e7d75fc011ad4c28836f6bc4656695078",
+  "state_sha256": "8da46bdb6c7198cfdbb03ec65918eaa3a04cb0105f3eb5dd5008e340f32dfdaa",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "22411bd816765fd409643708f652c1187973eacd154ed085379c7ca7da117614",
+  "state_sha256": "5402f7597a99f30123f7e10200c0ce0d15df3a98831303814410399f406a00a9",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "afecd988ae261bfab7f80a0e43846d1485232c031fcade23b19ba92ab2060cc0",
+  "state_sha256": "d6016f53042a29d9bed992a938e32caeecd87783313c049e5f71869fd3a4c933",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "5dbb2586362b6cf41fdd90b41cb1153c962768d0fa30324085b8e4181fe7a6d9",
+  "state_sha256": "37437423f8fcada00e3ff5e7c7214d0958c15969021283118b4ae3eb2dacfbfa",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "75ffc3df80f77cfffb370eccd8e1053656f0ae705ccbdd44cd25e8806400db29",
+  "state_sha256": "c5ae82793b16d34e8c38c18f4d29e7f401983953e7ec00913d04b623a7737174",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "15fa5a2a965efb92f3656d779b84e19e4848ee14820f80e49c47f32456a053c9",
+  "state_sha256": "ce81f1d48eb81adb6dee21f78fa295eed55d07f91fab7c6a526d335b39197747",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_lower/vimesanet_s_ic_sabs_strict_lower_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": "lower",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "56eef23182533423a868f283460a1dd7e813e24635122972fd738c3bad88ea91",
+  "state_sha256": "74693033402b1fddf9593577cdb9e181a32a619d25908e6d34c2d530812749e6",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2104_fold0.safetensors",
+  "fold": 0,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "a3933565eed59a5828f513a13a2b1b9217a6f2290f39eb29453eb91892791a8f",
+  "state_sha256": "f5cf0facf26f59bb4e32415db34e919d8589eb17365f15e0620d94731ba0baf9",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2104_fold1.safetensors",
+  "fold": 1,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "43c8587108c002e593bde954f66cc23be2f18ff3faa82bb3780a3ae6c82ca98f",
+  "state_sha256": "a0260b7e79fc274c8373a3be3e79de01a3255086bcfec86cd50c15dce52c6725",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2104_fold2.safetensors",
+  "fold": 2,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "67fc9d1e22051b751286cb1cb580ea6c3598e1d0a5970288c9813af7c624812e",
+  "state_sha256": "cec0b358331765e012ab3220b75dc0f79f29ab7771c382a242e934136f975b31",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2104_fold3.safetensors",
+  "fold": 3,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "d5b5b5edfcaeb31917ab8e3e4b10570e493600e773c02ad3aa280f1ce1301f52",
+  "state_sha256": "8e971c0f8e22c88a8e718b070279bc5d583ad3e1542c3609dd60741c14dd5fff",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2104_fold4.safetensors",
+  "fold": 4,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2104,
+  "sha256": "6c3f9789ffdcf3d6cae6da566ad273ec6f64f2d328a91a747df56e697e505923",
+  "state_sha256": "8d8b1073f7ade39c4f9b3a5bfac7c0d4229d19d6c394027d836449cb55ba9ff1",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2105_fold0.safetensors",
+  "fold": 0,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "0be37af13d8f927ce2a53f6262f76426c36ebc26614f2cb1d5d5f760e329baf9",
+  "state_sha256": "9f983371ff025edec9ea8c439f231d34ded1f1eb57b058cbb15f3e50e8f86e8a",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2105_fold1.safetensors",
+  "fold": 1,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "84e0b74c2eefd77da768e30bf545c8f714c077ec7540b1e24a613bf45fa7f1d1",
+  "state_sha256": "57ffbb6ed413e46b5faea540defd8157562177a0903d11498fb9b6de222e1edc",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2105_fold2.safetensors",
+  "fold": 2,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "f71fac57abee9d0e303328ff296df1aeab550678c7724ec1bc2f8c8c5f5bf224",
+  "state_sha256": "364f4a0b79e3aa0aed0eb3e751ccb2513bf7ac59335735b4d57d03a40a692083",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2105_fold3.safetensors",
+  "fold": 3,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "8268009313b8bdb6049cf3a9e69146adc026be1f94a4ff4b7f20a2d7419d7e73",
+  "state_sha256": "053a9083d844d058f68ce4baaec4f929eed806d4ba6fcf7173a9ffafa32861b9",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2105_fold4.safetensors",
+  "fold": 4,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2105,
+  "sha256": "30f225bd0073a8ae010f6245ae900a1a9237622c48790b73d849b4d9b60e80ca",
+  "state_sha256": "84bd60f596c8e82408fa206ddcd773ee0fc495bde3bfbd24dc10d5068e55940d",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2106_fold0.safetensors",
+  "fold": 0,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "9549e3324f432a89576c8ddbd0932a80e9763e1fa9c88d1301aec80d31e07e78",
+  "state_sha256": "21f9d6bfac69228a1bdfdb5e24ea05e218577bd442ebf52cce8a1cc640ea46ca",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2106_fold1.safetensors",
+  "fold": 1,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "33024dbccb5249d8b6a336ce2831e9a8c2b120006192d0f1d847af478e0b89df",
+  "state_sha256": "aee750403c1a03269138f2dc765d5d3caba91dc6a9f6905b2ac6dd07ade8dd2e",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2106_fold2.safetensors",
+  "fold": 2,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "d2c3a41ca020e7f42dd3c262288a654b5d63d4724c1bd2c04344efdee622017f",
+  "state_sha256": "5c3a9f0f58c30991ec8c796f6a2aa107ccfd0a48cd2a3cde2861ff7cbb0dd2a2",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2106_fold3.safetensors",
+  "fold": 3,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "712cfcf25d967942be35e96ce8e083cb8dd75cb6d0f2623a7bd5e9e8807a03f7",
+  "state_sha256": "78efd9bb91a26ae16361c52c0d134b60932bd134531062544712d6508ddaa1e8",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 68593132,
+  "cell": "sabs_strict",
+  "config": {
+   "backbone": {
+    "cg_steps": 3,
+    "channels": [
+     72,
+     144,
+     288,
+     576
+    ],
+    "conv_ffn": true,
+    "depths": [
+     2,
+     2,
+     8,
+     2
+    ],
+    "drop_path_rate": 0.1,
+    "gamma_init": 0.5,
+    "head_dim": 16,
+    "heads": 6,
+    "in_channels": 1,
+    "lambda_init": 1.0,
+    "lambda_min": 0.25,
+    "layer_scale": 0.1,
+    "output_stride": 16,
+    "stride1_channels": 24,
+    "value_dims": [
+     16,
+     64,
+     64
+    ]
+   },
+   "decoder_dim": 96,
+   "head_widths": [
+    48,
+    24
+   ],
+   "key_dim_cap": 64,
+   "label_dim": 16,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "loo_alpha": 1.0,
+   "loo_clip": 3.0,
+   "loo_normalise": true,
+   "passes": 2,
+   "read_heads": 2,
+   "read_layer_scale": 0.1,
+   "read_value_dim": 64,
+   "threshold": 0.8,
+   "tokens_per_key": 4,
+   "train_size": 256
+  },
+  "file": "fewshot/sabs_strict_upper/vimesanet_s_ic_sabs_strict_upper_seed2106_fold4.safetensors",
+  "fold": 4,
+  "group": "upper",
+  "model": "ViMesaNetIC",
+  "seed": 2106,
+  "sha256": "50a701cedb7cf816e63659fb4bd6027d637cda756a3f93f06c574bfd7c2e2706",
+  "state_sha256": "01dce6199ed4c6847e4be6505298b62d315fce7a6e98a5869bbd42e2259cf843",
+  "steps": 6000,
+  "trained_on": "TPU v5e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 140004272,
+  "cell": "imagenet",
+  "config": {
+   "cg_steps": 3,
+   "channels": [
+    96,
+    192,
+    384,
+    768
+   ],
+   "conv_ffn": true,
+   "depths": [
+    2,
+    2,
+    12,
+    2
+   ],
+   "drop_path_rate": 0.3,
+   "gamma_init": 0.5,
+   "head_dim": 16,
+   "heads": 8,
+   "in_channels": 3,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "layer_scale": 0.1,
+   "output_stride": 32,
+   "stride1_channels": 0,
+   "value_dims": [
+    16,
+    64,
+    64
+   ]
+  },
+  "file": "imagenet/vimesanet_b_in1k_e300.safetensors",
+  "fold": null,
+  "group": null,
+  "model": "ViMesaNet",
+  "seed": null,
+  "sha256": "7bf758683f9d9603591451bfc7bcd09d35f4d5a813990513516702d703d0c59c",
+  "state_sha256": "e2cf6b617075870592e22eb9dac1513b6f3563701f8a4d4f9c81c05fc5ffce8c",
+  "steps": null,
+  "trained_on": "TPU v6e",
+  "weights": "ema"
+ },
+ {
+  "bytes": 63671128,
+  "cell": "imagenet",
+  "config": {
+   "cg_steps": 3,
+   "channels": [
+    72,
+    144,
+    288,
+    576
+   ],
+   "conv_ffn": true,
+   "depths": [
+    2,
+    2,
+    8,
+    2
+   ],
+   "drop_path_rate": 0.2,
+   "gamma_init": 0.5,
+   "head_dim": 16,
+   "heads": 6,
+   "in_channels": 3,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "layer_scale": 0.1,
+   "output_stride": 32,
+   "stride1_channels": 0,
+   "value_dims": [
+    16,
+    64,
+    64
+   ]
+  },
+  "file": "imagenet/vimesanet_s_in1k_e300.safetensors",
+  "fold": null,
+  "group": null,
+  "model": "ViMesaNet",
+  "seed": null,
+  "sha256": "6f0078ad94c7365c38907c8b66f4386e8bd0f9a977839820b587aef3d6abaa56",
+  "state_sha256": "20701dd2a9ac333608913ea7402c3f88c1ce4766aeaccf5cc10fe5c908bb9a17",
+  "steps": null,
+  "trained_on": "TPU v6e",
+  "weights": "raw"
+ },
+ {
+  "bytes": 21602296,
+  "cell": "imagenet",
+  "config": {
+   "cg_steps": 3,
+   "channels": [
+    48,
+    96,
+    192,
+    384
+   ],
+   "conv_ffn": true,
+   "depths": [
+    2,
+    2,
+    4,
+    2
+   ],
+   "drop_path_rate": 0.1,
+   "gamma_init": 0.5,
+   "head_dim": 16,
+   "heads": 4,
+   "in_channels": 3,
+   "lambda_init": 1.0,
+   "lambda_min": 0.25,
+   "layer_scale": 0.1,
+   "output_stride": 32,
+   "stride1_channels": 0,
+   "value_dims": [
+    16,
+    64,
+    64
+   ]
+  },
+  "file": "imagenet/vimesanet_t_in1k_e300.safetensors",
+  "fold": null,
+  "group": null,
+  "model": "ViMesaNet",
+  "seed": null,
+  "sha256": "785463c82c14ccc6bc2c0a350b6ad915be5269ee440feb4b6f54d451adc414da",
+  "state_sha256": "2b91c3a1d7e19bac071c5585f2af6a28fbdb35b9b26a2fb423d5a9e2aede677c",
+  "steps": null,
+  "trained_on": "TPU v6e",
+  "weights": "ema"
+ }
+]

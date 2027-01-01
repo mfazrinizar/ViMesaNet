@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vimesanet"
+version = "0.1.0"
+description = "ViMesaNet: a hierarchical Mesa-layer vision backbone with in-context ridge regression for few-shot medical image segmentation"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "M. Fazri Nizar" }]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "numpy>=1.24",
+    "safetensors>=0.4",
+    "scipy>=1.10",
+    "pyyaml>=6.0",
+]
+keywords = ["vision backbone", "Mesa layer", "linear attention", "few-shot segmentation", "medical image segmentation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+# preparing and reading the medical datasets (NIfTI, DICOM, PNG)
+data = ["SimpleITK>=2.3", "nibabel>=5", "pydicom>=2.4", "Pillow>=9"]
+# downloading the released weights from the Hugging Face Hub (vimesanet-weights)
+hub = ["huggingface_hub>=0.20"]
+# Cloud TPU execution (the chunked Mesa operator and the on-device ridge solve)
+xla = ["torch_xla>=2.9"]
+
+[project.scripts]
+vimesanet-prepare = "vimesanet.cli.prepare:main"
+vimesanet-supervoxels = "vimesanet.cli.supervoxels:main"
+vimesanet-train = "vimesanet.cli.train:main"
+vimesanet-evaluate = "vimesanet.cli.evaluate:main"
+vimesanet-weights = "vimesanet.cli.weights:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+    "equivalence: checks against released weights or a reference implementation; skipped unless the inputs are given by environment variables",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["src"]

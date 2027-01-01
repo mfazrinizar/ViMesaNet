@@ -1,0 +1,21 @@
+# ViMesaNet-S pretrained on ImageNet-1k (300 epochs): the backbone configuration of its released weights.
+name: vimesanet_s
+title: ViMesaNet-S, ImageNet-1k
+model: vimesanet_s
+weights: imagenet/vimesanet_s_in1k_e300.safetensors
+config:
+  channels: [72, 144, 288, 576]
+  depths: [2, 2, 8, 2]
+  heads: 6
+  head_dim: 16
+  value_dims: [16, 64, 64]      # value width per head of stages 2, 3 and 4
+  conv_ffn: true
+  cg_steps: 3
+  in_channels: 3
+  stride1_channels: 0
+  drop_path_rate: 0.2
+  output_stride: 32
+  gamma_init: 0.5
+  lambda_min: 0.25
+  lambda_init: 1.0
+  layer_scale: 0.1

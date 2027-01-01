@@ -1,0 +1,72 @@
+# Abd-CT, Setting 2 (strict), kidneys: training slices holding either kidney are removed. Evaluate with
+# sabs_strict_upper.yaml.
+name: sabs_strict_lower
+cell: sabs_strict
+title: Abd-CT (SABS), Setting 2, strict, kidneys
+dataset: SABS
+setting: strict
+group: lower
+seeds: [2104, 2105, 2106]
+folds: [0, 1, 2, 3, 4]
+
+train:
+  model: vimesanet_s_ic
+  model_overrides: {}
+  init: imagenet/vimesanet_s_in1k_e300.safetensors
+  init_sha256: null
+  supervoxels: supervoxels_sabs_strict_lower.npz
+  supervoxels_sha256: null
+  size: 256
+  steps: 6000
+  warmup: null                  # steps // 20
+  batch: 8
+  microbatch: null
+  lr: 6.0e-4                    # the parts not taken from the ImageNet backbone
+  shell_lr_multiplier: 0.1      # the ImageNet-initialised trunk: 6.0e-5
+  weight_decay: 0.05
+  betas: [0.9, 0.999]
+  eps: 1.0e-8
+  clip: 1.0
+  ema_decay: 0.999
+  first_pass_weight: 1.0
+  commit_every: 500
+  keep_raw: true
+  episodes:
+    absence_probability: 0.3
+    absence_distance: 0.25
+    extent_share: 1.0
+    extent_guard: 0.04
+    empty_band: present
+    span_probability: 0.5
+    cross_scan_share: 0.5
+    gin_ipa_probability: 0.5
+    min_size: 200
+    cross_scan_draws: 9
+    cross_scan_window: 2.0
+    gin: {ipa: true, layers: 4, width: 2, kernels: [1, 3], slope: 0.01, eps: 1.0e-5, grid: 4, downscale: 2, order: 2}
+    augmentation:
+      flip: {v: false, h: false, t: false, p: 0.25}
+      affine: {rotate: 5, shift: [5, 5], shear: 5, scale: [0.9, 1.2]}
+      elastic: {alpha: 10, sigma: 5}
+      gamma_range: [0.5, 1.5]
+
+evaluate:
+  protocol: EP1
+  form: tt                      # test-time support adaptation (vt: the size-view alternative; zero: none)
+  rule: ges                     # per-slice decision rule (t0: logits > 0)
+  salts: [0, 1, 2]
+  value: run
+  source: null
+  adaptation:
+    steps: 200
+    split: 100
+    lr: 3.0e-4
+    ema_decay: 0.97
+    second_weight: 1.0
+    read: {step: 200, source: ema, alpha: 0.75}
+  recipe:
+    betas: [0.9, 0.999]
+    eps: 1.0e-8
+    weight_decay: 0.05
+    clip: 1.0
+    first_pass_weight: 1.0
